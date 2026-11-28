@@ -19,6 +19,7 @@ npm install
 npm run dev       # développement
 npm run build     # génère dist/ : 4 pages HTML, sitemap.xml, robots.txt, 404.html
 npm run preview   # sert dist/ en local
+npm run deploy    # publie sur GitHub Pages
 ```
 
 ## Réglages
@@ -41,9 +42,14 @@ langue, robots.txt, manifest, favicons, contenu lisible sans JavaScript.
 
 ## Déploiement
 
-**GitHub Pages** : le workflow `.github/workflows/deploy.yml` publie à chaque
-push sur `main`. Dans le dépôt : Settings › Pages › Source : « GitHub Actions ».
-Si le dépôt ne s'appelle pas `pilefy-site`, adaptez `url` dans `site.config.js`.
+**GitHub Pages** : en ligne sur https://thi-bo.github.io/pilefy-site/
+(Settings › Pages › source : branche `gh-pages`). Pour publier une mise à jour :
+
+```bash
+npm run deploy    # construit puis pousse dist/ sur la branche gh-pages
+```
+
+Si le dépôt change de nom, adaptez `url` dans `site.config.js`.
 
 **Nom de domaine** : mettez `url: 'https://votre-domaine'` puis ajoutez un
 fichier `public/CNAME` contenant le domaine.
