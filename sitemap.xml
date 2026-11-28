@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://thi-bo.github.io/pilefy-site/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://thi-bo.github.io/pilefy-site/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thi-bo.github.io/pilefy-site/en/" />
+  </url>
+  <url>
+    <loc>https://thi-bo.github.io/pilefy-site/en/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://thi-bo.github.io/pilefy-site/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thi-bo.github.io/pilefy-site/en/" />
+  </url>
+  <url>
+    <loc>https://thi-bo.github.io/pilefy-site/confidentialite/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://thi-bo.github.io/pilefy-site/confidentialite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thi-bo.github.io/pilefy-site/en/privacy/" />
+  </url>
+  <url>
+    <loc>https://thi-bo.github.io/pilefy-site/en/privacy/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://thi-bo.github.io/pilefy-site/confidentialite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thi-bo.github.io/pilefy-site/en/privacy/" />
+  </url>
+</urlset>
