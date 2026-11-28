@@ -15,6 +15,7 @@ function PlayGlyph() {
 export default function StoreButtons({ t, center = false }) {
   const live = Boolean(site.playStoreUrl)
   return (
+    <>
     <div className={'store-buttons' + (center ? ' is-center' : '')}>
       {live ? (
         <a className="btn btn-store" href={site.playStoreUrl} rel="noopener">
@@ -28,11 +29,17 @@ export default function StoreButtons({ t, center = false }) {
         </span>
       )}
       {site.apkUrl && (
-        <a className="btn btn-ghost" href={site.apkUrl} rel="noopener">
+        <a className="btn btn-ghost btn-apk" href={site.apkUrl} rel="noopener" download>
           <Download size={18} aria-hidden="true" />
           <span>{t.hero.apk}</span>
         </a>
       )}
     </div>
+    {site.apkUrl && (
+      <p className={'apk-note' + (center ? ' is-center' : '')}>
+        {t.hero.apkNote.replace(' ({size})', site.apkSize ? ` (${site.apkSize})` : '')}
+      </p>
+    )}
+    </>
   )
 }

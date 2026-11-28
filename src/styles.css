@@ -83,6 +83,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-ghost:hover { border-color: var(--primary); }
 .store-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .store-buttons.is-center { justify-content: center; }
+.apk-note { margin-top: 12px; max-width: 460px; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+.apk-note.is-center { margin: 14px auto 0; color: rgb(255 255 255 / .75); }
+.btn-apk { border-color: color-mix(in srgb, var(--primary) 45%, var(--line)); color: var(--primary); }
 .link-arrow { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-weight: 600; }
 .link-arrow svg { transition: transform .15s ease; }
 .link-arrow:hover svg { transform: translateX(3px); }
@@ -294,3 +297,4 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+.hero-actions .apk-note { margin-top: -8px; }

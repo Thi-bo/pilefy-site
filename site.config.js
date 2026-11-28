@@ -6,7 +6,9 @@ export const site = {
   // Lien Google Play. Laisser vide tant que l'app n'est pas publiée.
   playStoreUrl: '',
   // Lien de téléchargement direct de l'APK (ex. page Releases GitHub).
-  apkUrl: '',
+  apkUrl: 'https://github.com/Thi-bo/pilefy-site/releases/latest/download/Pilefy.apk',
+  // Taille affichée sous le bouton.
+  apkSize: '48 Mo',
   // Adresse de contact affichée dans la politique de confidentialité.
   contactEmail: '',
   version: '1.0.0',
