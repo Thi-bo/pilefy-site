@@ -1,0 +1,167 @@
+export default {
+  lang: 'fr',
+  locale: 'fr_FR',
+  home: '',
+  privacyPath: 'confidentialite/',
+  meta: {
+    title: 'Pilefy : scanner PDF gratuit, privé et hors ligne pour Android',
+    description:
+      'Scannez, fusionnez, compressez, signez et protégez vos PDF directement sur votre téléphone. Sans compte, sans publicité, rien ne quitte votre appareil.',
+    privacyTitle: 'Politique de confidentialité | Pilefy',
+    privacyDescription:
+      "Pilefy ne collecte aucune donnée : tout le traitement de vos PDF se fait sur votre appareil. Détails sur le stockage, la sécurité et la suppression.",
+  },
+  nav: {
+    features: 'Fonctionnalités',
+    how: 'Comment ça marche',
+    privacy: 'Vie privée',
+    faq: 'FAQ',
+    download: 'Télécharger',
+    menu: 'Menu',
+    close: 'Fermer',
+    switchLabel: 'English',
+    switchShort: 'EN',
+  },
+  hero: {
+    badge: '100 % sur votre téléphone',
+    title: 'Tous vos PDF,',
+    accent: 'rien ne sort de votre poche.',
+    subtitle:
+      'Pilefy scanne, fusionne, compresse, signe et protège vos documents sans compte et sans Internet. Simple, rapide, et vraiment privé.',
+    play: 'Disponible sur Google Play',
+    playSoon: 'Bientôt sur Google Play',
+    apk: "Télécharger l'APK",
+    secondary: 'Voir les fonctionnalités',
+    note: 'Gratuit · Sans publicité · Android 7 et plus',
+  },
+  stats: [
+    { value: '0', label: 'donnée collectée' },
+    { value: '12', label: 'outils PDF' },
+    { value: 'AES-256', label: 'chiffrement' },
+    { value: 'Hors ligne', label: 'tout le temps' },
+  ],
+  features: {
+    eyebrow: 'Fonctionnalités',
+    title: 'Une boîte à outils PDF complète',
+    subtitle: 'Tout ce dont vous avez besoin au quotidien, dans une interface sobre qui va droit au but.',
+    items: [
+      { icon: 'scan', title: 'Scanner intelligent', text: 'Bords détectés et redressés automatiquement. Plusieurs pages, depuis la caméra ou la galerie.' },
+      { icon: 'merge', title: 'Fusionner', text: 'Assemblez plusieurs PDF dans l’ordre voulu, en quelques secondes.' },
+      { icon: 'compress', title: 'Compresser', text: 'Sans perte, ou au maximum pour un envoi par e-mail. Un PDF de 30 Mo peut descendre sous 1 Mo.' },
+      { icon: 'split', title: 'Diviser et extraire', text: 'Gardez seulement les pages utiles, ou découpez un document en plusieurs fichiers.' },
+      { icon: 'organize', title: 'Organiser', text: 'Réordonnez, pivotez ou supprimez des pages d’un simple geste.' },
+      { icon: 'sign', title: 'Signer', text: 'Signez à la main et placez la signature exactement où il faut.' },
+      { icon: 'lock', title: 'Protéger', text: 'Ajoutez un mot de passe chiffré en AES-256, ou retirez-le quand vous le connaissez.' },
+      { icon: 'ocr', title: 'Reconnaissance de texte', text: 'Extrayez le texte d’un scan, hors ligne, dans les écritures les plus courantes.' },
+      { icon: 'convert', title: 'Convertir', text: 'Images vers PDF, PDF vers images, et documents Word (.docx) vers PDF.' },
+      { icon: 'crop', title: 'Rogner', text: 'Recadrez une photo ou une page pour ne garder que l’essentiel.' },
+      { icon: 'open', title: 'Ouvrir avec Pilefy', text: 'Ouvrez un PDF reçu par WhatsApp ou par e-mail, puis enregistrez-le en un geste.' },
+      { icon: 'folder', title: 'Vos fichiers restent à vous', text: 'Rangés dans Documents › Pilefy, visibles dans l’app Fichiers et conservés même après désinstallation.' },
+    ],
+  },
+  steps: {
+    eyebrow: 'Comment ça marche',
+    title: 'Du papier au PDF partagé en trois gestes',
+    items: [
+      { title: 'Scannez ou importez', text: 'Photographiez un document, choisissez des images, ou ouvrez un PDF reçu.' },
+      { title: 'Retouchez', text: 'Fusionnez, signez, compressez ou protégez : chaque outil tient sur un seul écran.' },
+      { title: 'Partagez', text: 'Envoyez le résultat par l’app de votre choix. L’original reste rangé sur votre téléphone.' },
+    ],
+  },
+  privacy: {
+    eyebrow: 'Vie privée',
+    title: 'Privé par conception, pas par promesse',
+    text: 'Vos contrats, factures et pièces d’identité ne devraient jamais transiter par un serveur inconnu. Avec Pilefy, ils ne quittent pas votre appareil.',
+    points: [
+      'Aucun compte, aucune publicité, aucun traceur',
+      'Aucune autorisation caméra, photos ou stockage demandée',
+      'Verrouillage par code PIN ou empreinte',
+      'Captures d’écran bloquées dans l’application',
+      'Pas de sauvegarde cloud cachée',
+    ],
+    link: 'Lire la politique de confidentialité',
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    title: 'Questions fréquentes',
+    items: [
+      { q: 'Pilefy est-il gratuit ?', a: 'Oui. Pilefy est gratuit, sans publicité et sans abonnement caché.' },
+      { q: 'Mes documents sont-ils envoyés sur Internet ?', a: 'Non. Tous les traitements (scan, compression, OCR, signature…) se font sur votre téléphone. Pilefy fonctionne même en mode avion.' },
+      { q: 'Où sont enregistrés mes fichiers ?', a: 'Dans le dossier Documents › Pilefy de votre téléphone (Android 11 et plus). Vous les retrouvez dans l’app Fichiers, et ils sont conservés si vous désinstallez l’application.' },
+      { q: 'Je viens de réinstaller Pilefy, ma bibliothèque est vide. Que faire ?', a: 'Ouvrez l’onglet Fichiers et touchez « Retrouver mes documents », puis autorisez l’accès au dossier Documents › Pilefy. Vos PDF reviennent, sans doublon.' },
+      { q: 'Pourquoi Pilefy ne demande-t-il aucune autorisation ?', a: 'Le scanner passe par l’interface sécurisée du système, et vous choisissez vous-même chaque fichier ou photo. Pilefy n’a donc jamais besoin d’accéder à toute votre galerie.' },
+      { q: 'Pilefy existe-t-il sur iPhone ?', a: 'La version Android sort en premier. Une version iOS est prévue.' },
+    ],
+  },
+  cta: {
+    title: 'Prêt à ranger vos papiers ?',
+    text: 'Installez Pilefy et transformez votre téléphone en scanner de poche, sans rien céder de votre vie privée.',
+  },
+  footer: {
+    tagline: 'Scanner et outils PDF, 100 % sur votre téléphone.',
+    privacy: 'Confidentialité',
+    rights: 'Tous droits réservés.',
+    language: 'Langue',
+  },
+  mock: {
+    title: 'Fichiers',
+    search: 'Rechercher un document',
+    docs: [
+      { name: 'Contrat de location.pdf', meta: '4 pages · 1,2 Mo' },
+      { name: 'Facture novembre.pdf', meta: '1 page · 180 Ko' },
+      { name: 'Passeport scan.pdf', meta: '2 pages · 640 Ko' },
+      { name: 'Relevé bancaire.pdf', meta: '3 pages · 410 Ko' },
+    ],
+    tabs: ['Accueil', 'Fichiers', 'Outils', 'Réglages'],
+    scan: 'Scanner',
+    toast: 'Compressé : 31 Mo → 915 Ko',
+  },
+  privacyPage: {
+    title: 'Politique de confidentialité',
+    updated: 'Dernière mise à jour : 28 novembre 2026',
+    intro: 'Pilefy est un gestionnaire de documents PDF qui fonctionne entièrement sur votre appareil.',
+    back: 'Retour à l’accueil',
+    contactMissing: 'Adresse de contact bientôt disponible.',
+    sections: [
+      {
+        h: 'Données collectées',
+        p: ['Aucune. Pilefy :'],
+        list: [
+          'ne demande pas de compte et ne contient aucun identifiant publicitaire ;',
+          'n’envoie vos documents, images, textes ou réglages à aucun serveur ;',
+          'n’intègre aucun outil de statistiques, de suivi ou de publicité ;',
+          'ne demande aucune autorisation d’accès à la caméra, aux photos ou au stockage.',
+        ],
+      },
+      {
+        h: 'Traitement des documents',
+        p: ['Tous les traitements (scan, fusion, compression, division, signature, protection par mot de passe, reconnaissance de texte, conversion) sont réalisés localement sur l’appareil.'],
+        list: [
+          'Scan de documents : l’interface de scan est fournie par les services Google Play de l’appareil (Google ML Kit Document Scanner). Les images sont traitées sur l’appareil et renvoyées directement à Pilefy.',
+          'Reconnaissance de texte (OCR) : modèles Google ML Kit intégrés à l’application, exécutés hors ligne.',
+          'Fichiers et photos : Pilefy n’accède qu’aux fichiers que vous choisissez explicitement dans les sélecteurs du système.',
+        ],
+      },
+      {
+        h: 'Stockage et sauvegarde',
+        p: [
+          'Les documents sont enregistrés sur l’appareil, dans le dossier Documents › Pilefy (Android 11 et plus) : vous les retrouvez dans l’application Fichiers du téléphone et ils sont conservés si vous désinstallez Pilefy. Les réglages et l’index de la bibliothèque restent dans l’espace privé de l’application.',
+          'Pilefy désactive la sauvegarde automatique dans le cloud et le transfert entre appareils : vos documents ne quittent jamais l’appareil, sauf si vous les partagez vous-même.',
+        ],
+      },
+      {
+        h: 'Sécurité',
+        list: [
+          'Verrouillage optionnel par code PIN (stocké sous forme d’empreinte dans le stockage sécurisé du système) et biométrie.',
+          'Protection des PDF par chiffrement AES-256.',
+          'Captures d’écran bloquées dans l’application.',
+        ],
+      },
+      {
+        h: 'Suppression',
+        p: ['Supprimer un document dans Pilefy l’efface de l’appareil. Désinstaller l’application supprime ses réglages et son index ; les documents du dossier Documents › Pilefy restent sur l’appareil jusqu’à ce que vous les supprimiez.'],
+      },
+      { h: 'Contact', contact: true, p: ['Pour toute question sur cette politique :'] },
+    ],
+  },
+}
