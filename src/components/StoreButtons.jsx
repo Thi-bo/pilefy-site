@@ -37,7 +37,7 @@ export default function StoreButtons({ t, center = false }) {
     </div>
     {site.apkUrl && (
       <p className={'apk-note' + (center ? ' is-center' : '')}>
-        {t.hero.apkNote.replace(' ({size})', site.apkSize ? ` (${site.apkSize})` : '')}
+        {t.hero.apkNote.replace(' ({size})', site.apkSize ? ` (${site.apkSize} ${t.lang === "fr" ? "Mo" : "MB"})` : '')}
       </p>
     )}
     </>
