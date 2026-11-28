@@ -1,6 +1,6 @@
 import { ArrowRight, ShieldCheck, Check, Plus } from 'lucide-react'
 import Icon from './Icon.jsx'
-import PhoneMockup from './PhoneMockup.jsx'
+import PhoneMockup, { Phone } from './PhoneMockup.jsx'
 import StoreButtons from './StoreButtons.jsx'
 import { href } from '../site.js'
 
@@ -36,6 +36,26 @@ export default function Home({ t }) {
             </div>
           ))}
         </div></div>
+      </section>
+
+      <section className="section gallery-section">
+        <div className="container">
+          <header className="section-head is-center">
+            <p className="eyebrow">{t.gallery.eyebrow}</p>
+            <h2>{t.gallery.title}</h2>
+            <p className="section-sub">{t.gallery.subtitle}</p>
+          </header>
+          <div className="gallery">
+            <figure className="reveal">
+              <Phone lang={t.lang} screen="accueil" theme="light" alt={t.mock.altHome} />
+              <figcaption>{t.gallery.home}</figcaption>
+            </figure>
+            <figure className="reveal">
+              <Phone lang={t.lang} screen="fichiers" theme="dark" alt={t.mock.altFiles} />
+              <figcaption>{t.gallery.files}</figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <section id="fonctionnalites" className="section">

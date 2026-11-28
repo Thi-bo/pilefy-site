@@ -106,17 +106,16 @@ export default {
     language: 'Language',
   },
   mock: {
-    title: 'Files',
-    search: 'Search documents',
-    docs: [
-      { name: 'Lease agreement.pdf', meta: '4 pages · 1.2 MB' },
-      { name: 'November invoice.pdf', meta: '1 page · 180 KB' },
-      { name: 'Passport scan.pdf', meta: '2 pages · 640 KB' },
-      { name: 'Bank statement.pdf', meta: '3 pages · 410 KB' },
-    ],
-    tabs: ['Home', 'Files', 'Tools', 'Settings'],
-    scan: 'Scan',
-    toast: 'Compressed: 31 MB → 915 KB',
+    altFiles: 'Pilefy Files screen: PDF library with previews',
+    altHome: 'Pilefy home screen: scan, import and PDF tools',
+    toast: "Compressed: 31 MB → 915 KB",
+  },
+  gallery: {
+    eyebrow: 'Preview',
+    title: 'The app, as it is',
+    subtitle: 'A clean interface, in light and dark mode. These are real Pilefy screenshots.',
+    home: 'Home · light mode',
+    files: 'Files · dark mode',
   },
   privacyPage: {
     title: 'Privacy policy',

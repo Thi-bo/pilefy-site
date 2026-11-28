@@ -106,17 +106,16 @@ export default {
     language: 'Langue',
   },
   mock: {
-    title: 'Fichiers',
-    search: 'Rechercher un document',
-    docs: [
-      { name: 'Contrat de location.pdf', meta: '4 pages · 1,2 Mo' },
-      { name: 'Facture novembre.pdf', meta: '1 page · 180 Ko' },
-      { name: 'Passeport scan.pdf', meta: '2 pages · 640 Ko' },
-      { name: 'Relevé bancaire.pdf', meta: '3 pages · 410 Ko' },
-    ],
-    tabs: ['Accueil', 'Fichiers', 'Outils', 'Réglages'],
-    scan: 'Scanner',
-    toast: 'Compressé : 31 Mo → 915 Ko',
+    altFiles: 'Écran Fichiers de Pilefy : bibliothèque de PDF avec aperçus',
+    altHome: 'Écran d’accueil de Pilefy : scanner, importer et outils PDF',
+    toast: "Compressé : 31 Mo → 915 Ko",
+  },
+  gallery: {
+    eyebrow: 'Aperçu',
+    title: 'L’application, telle quelle',
+    subtitle: 'Une interface sobre, en mode clair comme en sombre. Ces écrans sont de vraies captures de Pilefy.',
+    home: 'Accueil · mode clair',
+    files: 'Fichiers · mode sombre',
   },
   privacyPage: {
     title: 'Politique de confidentialité',

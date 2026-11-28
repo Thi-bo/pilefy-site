@@ -1,50 +1,44 @@
-import { Search, Home, FolderOpen, Wrench, Settings, ScanLine, CheckCircle2, WifiOff, MoreVertical } from 'lucide-react'
+import { CheckCircle2, WifiOff } from 'lucide-react'
+import { href } from '../site.js'
 
-const tabIcons = [Home, FolderOpen, Wrench, Settings]
-
-/** Aperçu stylisé de l'écran Fichiers de l'app (pas une capture). */
-export default function PhoneMockup({ t }) {
-  const m = t.mock
+/** Vraie capture de l'app dans un cadre de téléphone. */
+export function Phone({ lang, screen, theme, alt, eager = false }) {
+  const src = (t) => href(`screens/${lang}-${t}-${screen}.webp`)
+  const img = (
+    <img
+      src={src(theme || 'light')}
+      alt={alt}
+      width="780"
+      height="1688"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
+      decoding="async"
+    />
+  )
   return (
-    <div className="mockup" aria-hidden="true">
-      <div className="mockup-glow" />
-      <div className="phone">
-        <div className="phone-notch" />
-        <div className="screen">
-          <div className="screen-status"><span>9:41</span><span className="dots" /></div>
-          <div className="screen-title">{m.title}</div>
-          <div className="screen-search"><Search size={14} />{m.search}</div>
-          <ul className="screen-list">
-            {m.docs.map((d, i) => (
-              <li key={d.name} style={{ '--i': i }}>
-                <span className="pdf-thumb">PDF</span>
-                <span className="doc-text">
-                  <strong>{d.name}</strong>
-                  <small>{d.meta}</small>
-                </span>
-                <MoreVertical size={14} className="doc-more" />
-              </li>
-            ))}
-          </ul>
-          <span className="screen-fab"><ScanLine size={16} />{m.scan}</span>
-          <nav className="screen-tabs">
-            {m.tabs.map((label, i) => {
-              const I = tabIcons[i]
-              return (
-                <span key={label} className={i === 1 ? 'is-active' : ''}>
-                  <I size={15} />
-                  {label}
-                </span>
-              )
-            })}
-          </nav>
-        </div>
+    <div className="phone">
+      <div className="screen">
+        {theme ? img : (
+          <picture>
+            <source srcSet={src('dark')} media="(prefers-color-scheme: dark)" />
+            {img}
+          </picture>
+        )}
       </div>
-      <div className="float-card float-toast">
+    </div>
+  )
+}
+
+export default function PhoneMockup({ t }) {
+  return (
+    <div className="mockup">
+      <div className="mockup-glow" aria-hidden="true" />
+      <Phone lang={t.lang} screen="fichiers" alt={t.mock.altFiles} eager />
+      <div className="float-card float-toast" aria-hidden="true">
         <CheckCircle2 size={18} />
-        <span>{m.toast}</span>
+        <span>{t.mock.toast}</span>
       </div>
-      <div className="float-card float-offline">
+      <div className="float-card float-offline" aria-hidden="true">
         <WifiOff size={16} />
         <span>{t.stats[3].value}</span>
       </div>
